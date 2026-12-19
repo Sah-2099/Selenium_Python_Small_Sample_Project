@@ -1,0 +1,24 @@
+# Virtual environment
+.venv/
+venv/
+ENV/
+
+# Generated test reports & screenshots
+Reports/
+*.html
+screenshots/
+
+# Python cache & build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# PyCharm IDE files
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
